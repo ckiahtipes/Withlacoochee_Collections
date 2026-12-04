@@ -277,7 +277,7 @@ for(i in 1:length(type_colors)){
   }
 }
 
-plot(ksSRTM, add = TRUE, alpha = 0.8, col = gray.colors(50))
+#plot(ksSRTM, add = TRUE, alpha = 0.8, col = gray.colors(50))
 
 
 
